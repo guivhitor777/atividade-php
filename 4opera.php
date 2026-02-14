@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+</head>
+<body>
+    <h3>Calculadora</h3>
+
+    <form method="post">
+        <input type="number" name="numero1" step="any" required plaeholder= "Primeiro número">
+        <
+        
+    </form>
+</body>
+</html>
